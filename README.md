@@ -1,3 +1,5 @@
+# Kalendár mien (Slovenské meniny)
+
 Súbor meniny-sk.ics môžete importovať do aplikácie Home Assistant pomocou vstavanej integrácie „Lokálny kalendár" (odporúčané, jednorazový import)
 
 
